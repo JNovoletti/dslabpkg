@@ -146,14 +146,3 @@ This package is intended as a **minimal reproducible example** for:
 This package is licensed under the MIT License.
 
 ------------------------------------------------------------------------
-
-# 🚀 Depois de criar
-
-Rode:
-
-``` r
-usethis::use_readme_rmd()
-devtools::build_readme()
-```
-
-------------------------------------------------------------------------
